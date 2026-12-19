@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Omar Donnadieu&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 96, Total Commits  (last year) : 2193, Total PRs: 1298, Total Issues: 104, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Stars Earned: 96, Total Commits  (last year) : 2196, Total PRs: 1300, Total Issues: 104, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 56.2719441942644;
+        stroke-dashoffset: 56.27115046997806;
       }
     }
   
